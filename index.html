@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babio Aboudou Moumine - Développeur Web Full Stack</title>
+    <meta name="description" content="Portfolio de Babio Aboudou Moumine, développeur web junior spécialisé en HTML, CSS, JavaScript, Node.js, Express.js et MongoDB">
+    <meta name="keywords" content="développeur web, full stack, HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, portfolio">
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Bouton de changement de thème -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Changer le thème">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Moumine.dev</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#apropos" class="nav-link">À propos</a>
+                <a href="#competences" class="nav-link">Compétences</a>
+                <a href="#projets" class="nav-link">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="asset/images/picture2.png" alt="Babio Aboudou Moumine" class="profile-image">
+            </div>
+            <h1>BABIO Aboudou Moumine</h1>
+            <h2>Développeur Web Full Stack Junior</h2>
+            <p>Étudiant en Mathématiques et Informatique à l'UNSTIM | Formé par l'OIF</p>
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                <a href="asset/cv/cv-Rmoumine.pdf" class="btn btn-secondary" >Télécharger CV</a>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2>À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Pourquoi me choisir ?</h3>
+                    <p>Passionné par le développement web, j'ai récemment terminé ma formation de développeur web grâce à l'Organisation Internationale de la Francophonie (OIF). En parallèle de mes études en mathématiques et informatique à l'Université UNSTIM de Natitingou, j'ai acquis des compétences solides en développement full stack.</p>
+                    
+                    <h4>Mon parcours :</h4>
+                    <ul>
+                        <li>Étudiant en Mathématiques et Informatique à l'UNSTIM</li>
+                        <li>Formation développeur web certifiée par l'OIF</li>
+                        <li>Spécialisé en technologies web modernes</li>
+                        <li>Approche rigoureuse héritée des mathématiques</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2>Mes Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Front-End</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span>HTML5</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>CSS3</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Back-End</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2>Mes Projets</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="asset/images/guess-number.webp" alt="Projet 1">
+                    </div>
+                    <div class="project-content">
+                        <h3>Guess My Number</h3>
+                        <p>Guess My Number un jeu où on doit deviner un nombre généré par le jeu, pour obtenir une note sur 20.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/kaisein07/javaScript2.git" class="project-link">Code source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="asset/images/portfolio.jpg" alt="Projet 2">
+                    </div>
+                    <div class="project-content">
+                        <h3>Site Web Portfolio</h3>
+                        <p>Portfolio responsive développé en HTML, CSS et JavaScript avec animations et design moderne.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/kaisein07/mon_porfolio.git" class="project-link">Code source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="asset/images/base-de-données.jpg" alt="Projet 3">
+                    </div>
+                    <div class="project-content">
+                        <h3>API REST avec Express</h3>
+                        <p>API complète pour la gestion d'utilisateurs avec authentification JWT et base de données MongoDB.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/kaisein07/Book-App-API.git" class="project-link">Code source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="asset/images/crud-apis.png" alt="Projet 4">
+                    </div>
+                    <div class="project-content">
+                        <h3>Serveur web - Routes CRUD</h3>
+                        <p>Un serveur web (Express) qui gère les routes CRUD (Create, Read, Update and Delete ).</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Postman</span>
+                            <span class="tech-tag">CRUD</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">Node JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/kaisein07/node-js-01.git" class="project-link">Code source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="asset/images/api-restcontries.png" alt="Projet 5">
+                    </div>
+                    <div class="project-content">
+                        <h3>API RestContries</h3>
+                        <p>Afficher une liste des drapeaux de 20 pays sur une page web à partir de l'API RestContries .</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">API REST</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/kaisein07/JavaScript4.git" class="project-link">Code source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-moi</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Restons en contact</h3>
+                    <p>Intéressé par mes services ? N'hésitez pas à me contacter pour discuter de vos projets.</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>archimoom07@gmail.com </span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Natitingou, Bénin</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>UNSTIM - Université</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 BABIO Aboudou Moumine. Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/dev-abdoul07/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/kaisein07" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="archimoom07@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton WhatsApp flottant -->
+    <a href="https://wa.me/+22955015441" class="whatsapp-float" target="_blank" aria-label="Contacter via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
